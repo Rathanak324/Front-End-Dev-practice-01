@@ -1,0 +1,59 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Edit Quiz</title>
+
+  <link rel="stylesheet" href="../../css/Edit.css" />
+  <script type="module" src="edit.js"></script>
+</head>
+<body>
+
+  <nav class="Container">
+    <div class="Left">
+      <a href="../../index.html">
+        <img src="../../img/code_home.png" alt="Logo" class="logo">
+      </a>
+      <h3 class="Title">Quiz App</h3>
+    </div>
+
+    <div class="Right">
+      <a href="" class="EDIT">Edit quiz</a>
+      <a href="../play/play.html" class="PLAY">Play quiz</a>
+    </div>
+  </nav>
+
+  <main class="editor">
+    <button id="addBtn" class="add-btn">Add question</button>
+    <div id="questionList" class="question-list"></div>
+  </main>
+
+  <div id="modal" class="modal hidden" aria-modal="true" role="dialog">
+    <div class="modal-content">
+      <h3>Create / Edit Question</h3>
+
+      <input id="questionTitle" placeholder="Question title" />
+      <input id="choiceA" placeholder="Choice A" />
+      <input id="choiceB" placeholder="Choice B" />
+      <input id="choiceC" placeholder="Choice C" />
+      <input id="choiceD" placeholder="Choice D" />
+
+      <select id="correct">
+        <option value="A">Correct: A</option>
+        <option value="B">Correct: B</option>
+        <option value="C">Correct: C</option>
+        <option value="D">Correct: D</option>
+      </select>
+
+      <div class="modal-buttons">
+        <button id="btnCancel" type="button">Cancel</button>
+        <button id="btnSave"   type="button">Save</button>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
+``
